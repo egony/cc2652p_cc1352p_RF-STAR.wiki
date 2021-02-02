@@ -27,6 +27,8 @@ _____
 ![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0.jpg)
 ![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0_sch.png)
 
+Элементы Auto BSL используются для автоматической активации бутлоадера при прошивке. Их можно не устанавливать, но тогда придется нажимать кнопки (информация [в памятке](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip)). Транзисторы - NPN, например BC847C в корпусе SOT-23 (маркировка 1G).
+
 Возможно использование как USB-A, так и Micro-USB.
 
 В устройстве использован USB-UART чип CH340C (именно "C" в конце!). Из-за этого в конфиге zigbee2mqtt порт будет НЕ ttyAMA0! 
