@@ -8,6 +8,8 @@ _____
 
 Модули совместимы с прошивками для Launchpad от [Koenkk](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin). Следует использовать прошивку с названием CC1352P2_CC2652P_launchpad_*.zip.
 
+Я сделал [прошивку координатора](https://github.com/egony/cc2652p_cc1352p_RF-STAR/tree/main/firmware/coordinator) на основе патчей от [Koenkk](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/firmware.patch). С особенностями прошивки можно ознакомиться в описании.
+
 Устройства прошиваются через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип CC1352P1F. После первой прошивки через jtag возможно прошивать без использования программатора через backdoor bootloader. Памятка по прошивке [в этом архиве](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip).
 
 Ниже представлены устройства (ZigBee координаторы) на базе этих модулей. 
