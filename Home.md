@@ -51,7 +51,7 @@ _____
 
 ## Шилд для одноплатников.
 
-Шилд для одноплатников типа Raspberry Pi, Orange Pi и совместимых по разьему GPIO. Устанавливается на край гребенки GPIO (для Raspbery Pi 2..4 это пины 1-10).
+Шилд для одноплатников типа Raspberry Pi, Orange Pi и совместимых по разъему GPIO. Устанавливается на край гребенки GPIO (для Raspbery Pi 2..4 это пины 1-10).
 
 ![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/Pi_Shield_2652_RF-STAR_rev1.0.jpg)
 ![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/Pi_Shield_2652_RF-STAR_rev1.0_sch.png)
