@@ -8,7 +8,7 @@ RF-STAR modules with cc2652p/cc1352p chips are more expensive than [Ebyte module
 
 Modules are compatible with Launchpad firmware from [Koenkk](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin). Use the firmware named CC1352P2_CC2652P_**launchpad**_*.zip. On March 2021, Koen's firmware does not support LEDs.
 
-I made [coordinator firmware](https://github.com/egony/cc2652p_cc1352p_RF-STAR/tree/main/firmware/coordinator) based on patches from [Koenkk] (https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/firmware.patch). It is strongly recommend to read the description of the firmware!
+I made [coordinator firmware](https://github.com/egony/cc2652p_cc1352p_RF-STAR/tree/main/firmware/coordinator) based on patches from [Koenkk](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/firmware.patch). It is strongly recommend to read the description of the firmware!
 
 After the first flashing via jtag, it is possible to flash without using a programmer via a backdoor bootloader (via USB, if we are talking about sticks). Notes for the firmware flashing you can see in [this archive](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip).
 
