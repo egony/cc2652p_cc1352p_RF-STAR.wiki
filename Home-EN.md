@@ -2,9 +2,9 @@
 
 ### PCBs and firmware for boards based on RF-STAR modules (cc2652p/cc1352p chips)
 _____
-The entire family of coordinators based on cc1352p/cc2652p chips was given the general name **ZigBee stick v4**, because it based on and inherits the [stick v3] (https://github.com/egony/MODKAM-STICK-V3).
+The entire family of coordinators based on cc1352p/cc2652p chips was given the general name **ZigBee stick v4**, because it based on and inherits the [stick v3](https://github.com/egony/MODKAM-STICK-V3).
 
-RF-STAR modules with cc2652p/cc1352p chips are more expensive than [Ebyte modules](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Home-EN), but they have options with an IPX connector and an external antenna output on the board. I recommend using modules like RF-BM-2652P2 with a soldered IPX connector - there is the less trouble with those modules. You can buy modules, for example, [in this store] (https://aliexpress.ru/item/1005001585991549.html).
+RF-STAR modules with cc2652p/cc1352p chips are more expensive than [Ebyte modules](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Home-EN), but they have options with an IPX connector and an external antenna output on the board. I recommend using modules like RF-BM-2652P2 with a soldered IPX connector - there is the less trouble with those modules. You can buy modules, for example, [in this store](https://aliexpress.ru/item/1005001585991549.html).
 
 Modules are compatible with Launchpad firmware from [Koenkk](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin). Use the firmware named CC1352P2_CC2652P_**launchpad**_*.zip. On March 2021, Koen's firmware does not support LEDs.
 
@@ -24,40 +24,40 @@ Dimensions and type of components:
 
 ## Board for the factory case.
 
-Board for housing [VG-S48] (https://aliexpress.com/item/33004560005.html) / [AK-N-12] (https://aliexpress.ru/item/32764195967.html)
+Board for housing [VG-S48](https://aliexpress.com/item/33004560005.html)/[AK-N-12](https://aliexpress.ru/item/32764195967.html)
 
 ! [] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0.jpg)
 ! [] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0_sch.png)
 
-Auto BSL elements are used to automatically activate the bootloader when flashing. You don't have to install them, but then you have to press buttons (information [in the memo] (https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip)). Transistors - NPN, for example BC847C in SOT-23 package (marking 1G).
+Auto BSL parts are used to automatically activate the bootloader when flashing. You don't have to install them, but then you have to press buttons (information [in the memo](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip)). Transistors - NPN, for example BC847C in SOT-23 package (marking 1G).
 
 Both USB-A and Micro-USB can be used.
 
-Attention! The LED markings on the board are reversed! Solder the green LED into place R, red into place G.
+Attention! The LED markings on the board are reversed! Solder the green LED into place of R, red into place of G.
 
-The device uses a CH340C USB-UART chip (exactly "C" at the end!). Because of this, the port in the zigbee2mqtt config will NOT be ttyAMA0!
+The device uses a CH340C USB-UART chip (exactly "C" at the end!). Because of this, the port in the zigbee2mqtt config will NOT be ttyAMA0 or ttyACM0!
 
 It will be something like this:
 
     serial:
-      port: / dev / ttyUSB0 # <--- specify which port appeared in the system when the stick was turned on
+      port: / dev / ttyUSB0 # <--- specify which port appeared in the system when the stick was plugged in
 
     advanced:
       baudrate: 115200
       rtscts: false
 
 
-[Gerberas] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/raw/main/files/cc2652_RF-STAR_coordinator_rev1.0.zip) of this board.
+[Gerber files] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/raw/main/files/cc2652_RF-STAR_coordinator_rev1.0.zip) of this board.
 
-## Shield for single board.
+## Shield for single board computers.
 
-Shield for single board Raspberry Pi, Orange Pi and GPIO compatible. Installed on the edge of the GPIO comb (for Raspbery Pi 2..4, these are pins 1-10).
+Shield for single board computers like Raspberry Pi, Orange Pi and and others GPIO compatible. Installed on the edge of the GPIO pins (for Raspbery Pi 2..4, these are pins 1-10).
 
 ! [] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/Pi_Shield_2652_RF-STAR_rev1.0.jpg)
 ! [] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/Pi_Shield_2652_RF-STAR_rev1.0_sch.png)
 
-It should be remembered that the use of USB3 on a single board can negatively affect the performance of the shield (however, this is also true for USB sticks).
+You should know that the use of USB3 can negatively affect the performance of the shield (however, this is also true for USB sticks).
 
-For basic information on configuring single board devices, see the [memo] (https://github.com/egony/MODKAM-STICK-V3/blob/master/files/readme_pi_shield.txt).
+It is strongly recommend to read the notes for basic information to [configuring single board devices](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/readme_pi_shield.txt).
 
-[Gerberas] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/raw/main/files/Pi_Shield_2652_RF-STAR_rev1.0.zip) of this board.
+[Gerber files] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/raw/main/files/Pi_Shield_2652_RF-STAR_rev1.0.zip) of this board.
