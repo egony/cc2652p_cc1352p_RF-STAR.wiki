@@ -47,7 +47,7 @@ It will be something like this:
       rtscts: false
 
 
-[Gerber files] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/raw/main/files/cc2652_RF-STAR_coordinator_rev1.0.zip) of this board.
+[Gerber files](https://github.com/egony/cc2652p_cc1352p_RF-STAR/raw/main/files/cc2652_RF-STAR_coordinator_rev1.0.zip) of this board.
 
 ## Shield for single board computers.
 
@@ -60,4 +60,4 @@ You should know that the use of USB3 can negatively affect the performance of th
 
 It is strongly recommend to read the notes for basic information to [configuring single board devices](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/readme_pi_shield.txt).
 
-[Gerber files] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/raw/main/files/Pi_Shield_2652_RF-STAR_rev1.0.zip) of this board.
+[Gerber files](https://github.com/egony/cc2652p_cc1352p_RF-STAR/raw/main/files/Pi_Shield_2652_RF-STAR_rev1.0.zip) of this board.
