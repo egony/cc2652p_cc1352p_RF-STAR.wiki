@@ -29,7 +29,7 @@ Board for housing [VG-S48](https://aliexpress.com/item/33004560005.html)/[AK-N-1
 ![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0.jpg)
 ![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0_sch.png)
 
-Auto BSL parts are used to automatically activate the bootloader when flashing. You don't have to install them, but then you have to press buttons (information [in the memo](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip)). Transistors - NPN, for example BC847C in SOT-23 package (marking 1G).
+Auto BSL parts are used to automatically activate the bootloader when flashing. You don't have to install them, but then you have to install and press buttons for flashing (information [in the memo](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip)). Transistors - NPN, for example BC847C in SOT-23 package (marking 1G).
 
 Both USB-A and Micro-USB can be used.
 
