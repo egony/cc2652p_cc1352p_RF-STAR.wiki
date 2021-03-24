@@ -1,16 +1,16 @@
 # ZigBee stick v4 (RF-STAR modules)
 
-### Boards for stick v4 based on RF-STAR modules (cc2652p / cc1352p chips)
+### PCBs and firmware for boards based on RF-STAR modules (cc2652p/cc1352p chips)
 _____
-The entire family of coordinators based on cc1352p / cc2652p chips was given the general name ** ZigBee stick v4 **, because is the heirs of [stick v3] (https://github.com/egony/MODKAM-STICK-V3).
+The entire family of coordinators based on cc1352p/cc2652p chips was given the general name **ZigBee stick v4**, because it based on and inherits the [stick v3] (https://github.com/egony/MODKAM-STICK-V3).
 
-RF-STAR modules with cc2652p / cc1352p chips are somewhat more expensive than [Ebyte modules] (https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki), but they have options with an IPX connector and an external antenna output on the board ... I recommend using modules like RF-BM-2652P2 with a soldered IPX connector - there is the least trouble with such modules. You can buy modules, for example, [in this store] (https://aliexpress.ru/item/1005001585991549.html).
+RF-STAR modules with cc2652p/cc1352p chips are more expensive than [Ebyte modules](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Home-EN), but they have options with an IPX connector and an external antenna output on the board. I recommend using modules like RF-BM-2652P2 with a soldered IPX connector - there is the less trouble with those modules. You can buy modules, for example, [in this store] (https://aliexpress.ru/item/1005001585991549.html).
 
-Modules are compatible with Launchpad firmware from [Koenkk] (https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin). Use the firmware named CC1352P2_CC2652P_launchpad _ *. Zip.
+Modules are compatible with Launchpad firmware from [Koenkk](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin). Use the firmware named CC1352P2_CC2652P_**launchpad**_*.zip. On March 2021, Koen's firmware does not support LEDs.
 
-I made [coordinator firmware] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/tree/main/firmware/coordinator) based on patches from [Koenkk] (https://github.com/Koenkk/Z-Stack -firmware / blob / master / coordinator / Z-Stack_3.x.0 / firmware.patch). The features of the firmware can be found in the description.
+I made [coordinator firmware](https://github.com/egony/cc2652p_cc1352p_RF-STAR/tree/main/firmware/coordinator) based on patches from [Koenkk] (https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/firmware.patch). It is strongly recommend to read the description of the firmware!
 
-Devices are flashed via jtag [similar to the cc2538 chip] (https://modkam.ru/?p=1188), but the CC1352P1F chip should be selected. After the first flashing via jtag, it is possible to flash without using a programmer via the backdoor bootloader. Firmware cheat sheet [in this archive] (https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip).
+After the first flashing via jtag, it is possible to flash without using a programmer via a backdoor bootloader (via USB, if we are talking about sticks). Notes for the firmware flashing you can see in [this archive](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip).
 
 Below are the devices (ZigBee coordinators) based on these modules.
 
@@ -18,8 +18,8 @@ Dimensions and type of components:
 - C1,2 - b-case.
 - C3.4 - 0805
 - R1-3 - 0805
-- LED1 - green, LED2 - red. (0805) !!! Attention! Solder the green LED in place R, red - in place G
-- Buttons 3 * 4mm.
+- LED1 - green, LED2 - red. (1206) !!! Attention! Solder the green LED in place of R, red - in place of G
+- Buttons 3*4mm.
 - PCB thickness - 1.6mm.
 
 ## Board for the factory case.
