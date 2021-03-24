@@ -40,7 +40,7 @@ The device uses a CH340C USB-UART chip (exactly "C" at the end!). Because of thi
 It will be something like this:
 
     serial:
-      port: / dev / ttyUSB0 # <--- specify which port appeared in the system when the stick was plugged in
+      port: /dev/ttyUSB0 # <--- specify which port appeared in the system when the stick was plugged in
 
     advanced:
       baudrate: 115200
