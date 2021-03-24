@@ -26,8 +26,8 @@ Dimensions and type of components:
 
 Board for housing [VG-S48](https://aliexpress.com/item/33004560005.html)/[AK-N-12](https://aliexpress.ru/item/32764195967.html)
 
-! [] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0.jpg)
-! [] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0_sch.png)
+![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0.jpg)
+![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0_sch.png)
 
 Auto BSL parts are used to automatically activate the bootloader when flashing. You don't have to install them, but then you have to press buttons (information [in the memo](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip)). Transistors - NPN, for example BC847C in SOT-23 package (marking 1G).
 
@@ -53,8 +53,8 @@ It will be something like this:
 
 Shield for single board computers like Raspberry Pi, Orange Pi and and others GPIO compatible. Installed on the edge of the GPIO pins (for Raspbery Pi 2..4, these are pins 1-10).
 
-! [] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/Pi_Shield_2652_RF-STAR_rev1.0.jpg)
-! [] (https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/Pi_Shield_2652_RF-STAR_rev1.0_sch.png)
+![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/Pi_Shield_2652_RF-STAR_rev1.0.jpg)
+![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/Pi_Shield_2652_RF-STAR_rev1.0_sch.png)
 
 You should know that the use of USB3 can negatively affect the performance of the shield (however, this is also true for USB sticks).
 
