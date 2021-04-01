@@ -10,7 +10,7 @@ Modules are compatible with Launchpad firmware from [Koenkk](https://github.com/
 
 I made [coordinator firmware](https://github.com/egony/cc2652p_cc1352p_RF-STAR/tree/main/firmware/coordinator) based on patches from [Koenkk](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/firmware.patch). It is strongly recommend to read the description of the firmware!
 
-After the first flashing via jtag, it is possible to flash without using a programmer via a backdoor bootloader (via USB, if we are talking about sticks). Notes for the firmware flashing you can see in [this archive](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/files/Flashing_v4.zip).
+After the first flashing via jtag, it is possible to flash without using a programmer via a backdoor bootloader (via USB, if we are talking about sticks). Notes for the firmware flashing you can see on [this page](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing).
 
 Below are the devices (ZigBee coordinators) based on these modules.
 
