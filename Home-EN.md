@@ -19,7 +19,7 @@ Some modules come with BSL activated. They can be flashed first time without a p
 Below are the devices (ZigBee coordinators) based on these modules.
 
 Dimensions and type of components:
-- C1,2 - tantalum, b-case или a-case.
+- C1,2 - tantalum, b-case or a-case.
 - C3.4 - 0805
 - R1-3 - 0805
 - LED1 - green, LED2 - red. (1206) !!! Attention! Solder the green LED in place of R, red - in place of G
