@@ -10,19 +10,23 @@ Modules are compatible with Launchpad firmware from [Koenkk](https://github.com/
 
 I made [coordinator firmware](https://github.com/egony/cc2652p_cc1352p_RF-STAR/tree/main/firmware/coordinator) based on patches from [Koenkk](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/firmware.patch). It is strongly recommend to read the description of the firmware!
 
-After the first flashing via jtag, it is possible to flash without using a programmer via a backdoor bootloader (via USB, if we are talking about sticks). Notes for the firmware flashing you can see on [this page](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing).
+Modules can be flashed via jtag [similar to the cc2538 chip](https://modkam.ru/?p=1188), but **CC1352P1F** chip should be selected. You can also flash [via jtag using Raspberry Pi](https://www.youtube.com/watch?v=0XOozGlbU7U), but this method does not always work.
+
+After the first flashing via jtag, it is possible to flash without programmer, using the BSL - backdoor serial loader built into the chip. USB dongles are flashed via USB, shields (Pi hats) - directly on the single board computers. Flashing instructions - [on this page](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing).
+
+Some modules come with BSL activated. They can be flashed first time without a programmer. But impossible to predict if BSL activated in a particular module. 
 
 Below are the devices (ZigBee coordinators) based on these modules.
 
 Dimensions and type of components:
-- C1,2 - b-case.
+- C1,2 - tantalum, b-case или a-case.
 - C3.4 - 0805
 - R1-3 - 0805
 - LED1 - green, LED2 - red. (1206) !!! Attention! Solder the green LED in place of R, red - in place of G
 - Buttons 3*4mm.
 - PCB thickness - 1.6mm.
 
-## Board for the factory case.
+## Zigbee USB dongle.
 
 Board for housing [VG-S48](https://aliexpress.com/item/33004560005.html)/[AK-N-12](https://aliexpress.ru/item/32764195967.html)
 
@@ -61,3 +65,7 @@ You should know that the use of USB3 can negatively affect the performance of th
 It is strongly recommend to read the notes for basic information to [configuring single board devices](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/readme_pi_shield.txt).
 
 [Gerber files](https://github.com/egony/cc2652p_cc1352p_RF-STAR/raw/main/files/Pi_Shield_2652_RF-STAR_rev1.0.zip) of this board.
+
+## How to buy
+
+If you are interested in these devices and their newer versions - contact me in [Telegram](http://t.me/Egony). 
