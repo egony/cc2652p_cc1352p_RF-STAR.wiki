@@ -12,7 +12,7 @@ I made [coordinator firmware](https://github.com/egony/cc2652p_cc1352p_RF-STAR/t
 
 Modules can be flashed via jtag [similar to the cc2538 chip](https://modkam.ru/?p=1188), but **CC1352P1F** chip should be selected. You can also flash [via jtag using Raspberry Pi](https://www.youtube.com/watch?v=0XOozGlbU7U), but this method does not always work.
 
-After the first flashing via jtag, it is possible to flash without programmer, using the BSL - backdoor serial loader built into the chip. USB dongles are flashed via USB, shields (Pi hats) - directly on the single board computers. Flashing instructions - [on this page](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing).
+After the first flashing via jtag, it is possible to flash without programmer, using the BSL - backdoor serial loader built into the chip. USB dongles are flashed via USB, shields (Pi hats) - directly on the single board computers. Flashing instructions - [on this page](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing-EN).
 
 Some modules come with BSL activated. They can be flashed first time without a programmer. But impossible to predict if BSL activated in a particular module. 
 
@@ -33,7 +33,7 @@ Board for housing [VG-S48](https://aliexpress.com/item/33004560005.html)/[AK-N-1
 ![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0.jpg)
 ![](https://github.com/egony/cc2652p_cc1352p_RF-STAR/blob/main/images/cc2652p_RF-STAR_rev.1.0_sch.png)
 
-Auto BSL parts are used to automatically activate the bootloader when flashing. You don't have to install them, but then you have to install and press buttons for [flashing](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing). Transistors - NPN, for example BC847C in SOT-23 package (marking 1G).
+Auto BSL parts are used to automatically activate the bootloader when flashing. You don't have to install them, but then you have to install and press buttons for [flashing](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing-EN). Transistors - NPN, for example BC847C in SOT-23 package (marking 1G).
 
 Both USB-A and Micro-USB can be used.
 
