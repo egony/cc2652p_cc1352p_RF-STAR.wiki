@@ -1,7 +1,5 @@
 # ZigBee stick v4 (RF-STAR modules)
 
-### PCBs and firmware for boards based on RF-STAR modules (cc2652p/cc1352p chips)
-_____
 The entire family of coordinators based on cc1352p/cc2652p chips was given the general name **ZigBee stick v4**, because it based on and inherits the [stick v3](https://github.com/egony/MODKAM-STICK-V3).
 
 RF-STAR modules with cc2652p/cc1352p chips are more expensive than [Ebyte modules](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Home-EN), but they have options with an IPX connector and an external antenna output on the board. I recommend using modules like RF-BM-2652P2 with a soldered IPX connector - there is the less trouble with those modules. You can buy modules, for example, [in this store](https://aliexpress.ru/item/1005001585991549.html).
