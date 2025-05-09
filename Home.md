@@ -43,8 +43,6 @@
 
     serial:
       port: /dev/ttyUSB0 # <--- уточнить, какой порт в системе появился при включении стика
-
-    advanced:
       baudrate: 115200
       rtscts: false
 
